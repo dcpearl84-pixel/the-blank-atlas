@@ -1,0 +1,203 @@
+key,en,ja
+game_title,The Blank Atlas,空白の地図帳
+game_tagline,Every blank page is a place waiting to be remembered.,空白のページは、思い出されるのを待つ場所。
+ui_new_game,New Game,はじめから
+ui_continue,Continue,つづきから
+ui_settings,Settings,設定
+ui_close,Close,閉じる
+ui_back,Back,戻る
+ui_save,Save Game,セーブする
+ui_saved_toast,Progress recorded in the Living Atlas.,記録を生きている地図帳に書き留めた。
+ui_return_title,Return to Title,タイトルへ戻る
+ui_keep_exploring,Keep Exploring,探索をつづける
+ui_lang_label,Language,言語
+ui_lang_en,English,English
+ui_lang_ja,日本語,日本語
+ui_text_speed,Text Speed,文字送り
+ui_speed_normal,Normal,ふつう
+ui_speed_fast,Fast,はやい
+ui_speed_instant,Instant,瞬間
+ui_ambient_vol,Sea & Breeze,波と風の音
+ui_bgm_vol,Music (BGM),音楽（BGM）
+ui_sfx_vol,Sound Effects,効果音
+ui_touch_label,On-Screen Touch Controls,画面タッチ操作
+ui_touch_auto,Auto,自動
+ui_touch_on,On,オン
+ui_touch_off,Off,オフ
+ui_tab_atlas,Atlas,地図帳
+ui_tab_journal,Spirit Journal,精霊図鑑
+ui_tab_bag,Bag,持ち物
+ui_tab_settings,Settings,設定
+ui_memory_ink,Memory Ink,記憶のインク
+ui_lantern_on,Lantern: Lit,提灯：点灯
+ui_lantern_off,Lantern: Dim,提灯：消灯
+ui_tiptoe_active,Tip-Toe,そーっと歩き
+ui_hint_controls,WASD/Arrows: Move  •  Shift: Tip-toe  •  E: Interact  •  Q: Lantern  •  Tab: Atlas,WASD/矢印: 移動  •  Shift: そーっと  •  E: 調べる  •  Q: 提灯  •  Tab: 地図帳
+ui_hint_touch_interact,Interact,調べる
+ui_hint_touch_lantern,Lantern,提灯
+ui_hint_touch_atlas,Atlas,地図帳
+ui_prompt_talk,Talk,話す
+ui_prompt_examine,Examine,調べる
+ui_prompt_pick_up,Collect,拾う
+ui_prompt_offer_shell,Offer Tide Shell,潮の貝殻を差し出す
+ui_prompt_repair_ink,Spend 1 Memory Ink to Restore,記憶のインクを1つ使って復旧する
+ui_prompt_survey,Survey Coast,海岸を測量する
+ui_continue_prompt,Tap or press E to continue,クリックまたは E でつづける
+ui_margin_notes,Wren's Margin Notes,レンの余白メモ
+ui_atlas_status_blank,Brinewick Coast — Unmapped except for a faint shoreline.,潮風村の海岸――かすかな海岸線だけの白紙ページ。
+ui_atlas_status_restored,Brinewick Coast — Harbour route and Brinewick Lighthouse restored!,潮風村の海岸――港の道と潮風灯台が地図に戻った！
+ui_no_notes_yet,No margin notes written yet.,まだ余白メモはありません。
+ui_undiscovered,???,？？？
+ui_discovered_badge,Befriended,ともだち
+ui_ink_spent_none,No Memory Ink spent yet.,まだ記憶のインクを使っていません。
+ui_items_progress,Items: %d / 5,持ち物：%d / 5
+ui_item_acquired_header,★ Key Item Found,★ 大事なものを見つけた
+ui_ink_gained_line,+1 Memory Ink (Total: %d)  •  Items: %d / 5,記憶のインク +1（合計：%d） • 持ち物：%d / 5
+ui_hud_settings,Settings,設定
+ui_ink_spent_toast,%s restored! (Memory Ink left: %d),%s を復旧した！（残りのインク：%d）
+ui_end_title,Prototype complete — the lighthouse has a name again.,試作版おわり――灯台に、名前が戻った。
+ui_end_sub,Thank you for walking Brinewick Coast with Wren and Ember.,レンと火種と潮風村の海岸を歩いてくれて、ありがとう。
+
+obj_survey_lighthouse,Objective: Survey the lighthouse (and explore Brinewick),目標：灯台を測量する（潮風村も歩いてみよう）
+obj_befriend_pocha,Hint: Shine Ember's lantern at the Tide Pools & walk gently,ヒント：提灯を灯して潮だまりへ。そーっと歩こう
+obj_return_wen,Objective: Return to Mrs. Wen in Bakery Lane,目標：パン屋通りのウェン婆さんのところへ戻る
+obj_complete,Brinewick Coast restored! Explore freely or visit Mrs. Wen.,潮風村の海岸が復旧！ 自由に歩くかウェン婆さんに話しかけよう
+
+spk_narration,Narration,ナレーション
+spk_wren,Wren,レン
+spk_ember,Ember,火種
+spk_mrs_wen,Mrs. Wen,ウェン婆さん
+spk_kaia,Kaia,カイア
+spk_pocha,Pocha,ぽちゃ
+spk_atlas,Living Atlas,生きている地図帳
+
+op_narration_1,The village had not disappeared.,村は、消えたわけではなかった。
+op_narration_2,"The bakery still opened at dawn. The ferry still crossed the river. Old Mrs. Wen still left a bowl of soup on the lighthouse steps, although nobody could remember who it was for.","パン屋は今も夜明けに開く。渡し船は今も川を渡る。ウェン婆さんは今も灯台の階段にスープを置いていく。誰のためだったか、もう誰も思い出せないのに。"
+op_narration_3,Only the map had forgotten them.,忘れてしまったのは、地図の方だった。
+op_ember_1,You're doing the face.,ねえ、その顔。
+op_wren_1,...,……。
+op_ember_2,"The “this village is hiding something and I'm going to climb the lighthouse about it” face.",「この村、何か隠してる。灯台に登れば分かる」って顔。
+op_choice_1,“The page is blank.”,「ページが真っ白」
+op_choice_2,“Mrs. Wen's soup.”,「ウェン婆さんのスープ」
+op_choice_3,[Show Ember the atlas.],［火種に地図帳を見せる］
+op_ember_3,"Exactly. A village with a bakery, a ferry, and a soup nobody ordered — and the atlas says there's nothing here but coastline.","そう、それ。パン屋も渡し船も、誰も頼んでないスープもある村なのに、地図帳には海岸線しかない。"
+op_ember_4,Either the map is lying or we're having a very detailed shared dream. I vote map. Dreams rarely smell this strongly of fish.,地図が嘘をついてるか、二人でやけに細かい夢を見てるか。火種は地図に一票。夢はこんなに魚臭くない。
+op_wen_1,"Morning, dear. Morning, little fire. Off to the lighthouse again? Mind the third step. It remembers being broken, even if nobody else does.","おはよう、あんたも、小さい火も。また灯台かい？ 三段目に気をつけな。あの段は、自分が壊れてることを覚えてるからね。他の誰も覚えてなくても。"
+op_ember_5,Mrs. Wen. Quick question. Who is the soup for?,婆さん、ちょっと聞いていい？ そのスープ、誰の？
+op_wen_2,"For the keeper, of course.",守り人のに決まってるだろう。
+op_ember_6,The lighthouse keeper?,灯台守の？
+op_wen_3,...The keeper. Well. Whoever keeps the light. Soup is soup. It would be rude to stop now.,……守り人の。まあ、灯りを守る誰かのだよ。スープはスープ。今さらやめる方が失礼だろう。
+op_wren_margin_soup,"[Margin note: “Soup — every morning. Recipient unknown. Do not let Ember eat it.”]",［余白メモ：「スープ――毎朝。宛先不明。火種に食べさせないこと。」］
+op_ember_7,I saw that. ...Fine. One spoonful. For cartography.,見えてるって。……一口だけ。測量のため。
+op_atlas_shiver,[The atlas page shivers. A single ink path draws toward the lighthouse — ending in a tiny fox-shaped mark.],［地図帳のページが震え、灯台へ続く一本のインク線と、小さな狐の印が浮かび上がった。］
+op_ember_8,...I didn't draw that. I don't think I drew that.,……火種、描いてない。描いてない、と思う。
+op_ember_9,"Right. New rule. If the map starts drawing us, we charge it rent. Come on — lighthouse!","よし、新しい決まり。地図があたしたちを描き始めたら、家賃を取る。行こう、灯台へ！"
+
+margin_soup,“Soup — every morning. Recipient unknown. Do not let Ember eat it.”,「スープ――毎朝。宛先不明。火種に食べさせないこと。」
+margin_third_step,“Third lighthouse step repaired with Memory Ink. Even stone remembers kindness.”,「灯台の三段目を記憶のインクで修復。石も優しさを覚えている。」
+margin_bakery_sign,“Brinewick Bakery — name restored. Smells like warm yeast and sea salt.”,「潮風パン屋――名前が戻った。焼きたてのパンと潮風の匂い。」
+margin_pocha,“Pocha befriended at the Tide Pools. Brave for three seconds at a time.”,「潮だまりで『ぽちゃ』と友達になった。3秒だけ勇敢。」
+margin_lighthouse,“Brinewick Lighthouse surveyed and named. The bell rings across the harbour again.”,「潮風灯台を測量し、名前を取り戻した。港に鐘が再び響く。」
+
+item_tide_shell_name,Tide Shell,潮の貝殻
+item_tide_shell_desc,A pearly coastal shell humming softly with high tide. Shy water spirits adore them.,潮の満ち引きのようにかすかに鳴る真珠色の貝殻。恥ずかしがり屋の水の精霊が大好き。
+item_recipe_card_name,Mrs. Wen's Recipe Card,ウェン婆さんのレシピ札
+item_recipe_card_desc,Flour-dusted card for sea-salt broth and crusty loaves. Smells like morning.,小麦粉がついた潮風スープとパンのレシピ札。朝の匂いがする。
+item_ferry_token_name,Brass Ferry Token,真鍮の渡し船札
+item_ferry_token_desc,An old harbour token stamped with a little turtle carrying a lantern on its shell.,甲羅に提灯を乗せた小さな亀が刻まれた古い渡し船の札。
+item_lens_shard_name,Sea-Glass Lens Shard,シーグラスのレンズ片
+item_lens_shard_desc,Smoothed by decades of surf — it still catches light like a lighthouse prism.,長い波に磨かれたガラス片。灯台のプリズムのように光を捉える。
+item_fox_rubbing_name,Fox-Mark Rubbing,狐印の拓本
+item_fox_rubbing_desc,Charcoal rubbing of an inked fox mark hidden in the harbour stone. Why does it match Ember's tail?,港の石に隠されていた狐印の拓本。どうして火種の尻尾と同じ形なんだろう。
+
+dlg_pickup_shell,"A pale pearly shell! Ember whispers: “Save that for whatever's splashing in the tide pools.”","真珠色の貝殻だ！ 火種がささやく。「潮だまりで跳ねてる子への手土産にしよう。」"
+dlg_pickup_recipe,"Mrs. Wen's recipe card! Even the ink smells lightly of nutmeg and roasted crust.",ウェン婆さんのレシピ札！ インクまでナツメグと焼きたてパンの匂いがする。
+dlg_pickup_token,"A brass ferry token stamped with a turtle. Who used to sail out past the pier?",亀が刻まれた真鍮の渡し船札。昔はここから誰が船を出していたんだろう。
+dlg_pickup_shard,"A sea-glass lens shard from the old lighthouse lantern. It warms your palm.",古い灯台レンズの欠片。手のひらの上でほんのり温かい。
+dlg_pickup_fox_mark,"A hidden fox mark glows under Ember's lantern! Ember quickly looks away: “Coincidence. Clearly a very stylish seagull.”","火種の提灯に照らされて狐の印が浮かび上がった！ 火種は慌てて目をそらす。「偶然。たぶんオシャレなカモメの足跡。」"
+toast_got_item_ink,Collected %s (+1 Memory Ink),%s を手に入れた（記憶のインク +1）
+
+dlg_soup_bowl_pre,Still steaming on the stone wall. Mrs. Wen left enough broth for two... or one very persistent fox.,石垣の上でまだ湯気を立てている。ウェン婆さんは二人分……あるいは食いしん坊の狐一匹分を残していった。
+dlg_soup_bowl_post,The bowl is warm in the morning sun. Now the lighthouse has a name to go with its keeper's lunch.,朝の陽だまりの中で器が温かい。もう「誰のため」か、名前を思い出せる日が近い。
+
+dlg_ferry_bell_pre,The brass harbour bell hangs silent. Its rope feels dry and forgotten by the sea wind.,真鍮の渡し鐘は静まり返っている。縄も潮風に忘れられたように乾いている。
+dlg_ferry_bell_post,Every sea breeze sets the restored ferry bell chiming across the harbour water.,潮風が吹くたび、復旧した渡し鐘が港の水面へ澄んだ音を響かせる。
+
+dlg_kaia_pre_1,"Hey there, map-kid. Keeping dry? If you're heading down to the tide pools, watch your step.",やあ、地図師見習い。濡れてないかい？ 潮だまりへ行くなら足元に気をつけな。
+dlg_kaia_pre_2,"Something shy lives in that fog. Run at it and it bolts — try Ember's lantern and tip-toeing slow.",あの霧の中に恥ずかしがり屋がいるんだ。走ると逃げるよ。火種の提灯を灯して、そーっと歩いてみな。
+dlg_kaia_post_1,"Did you hear that bell?! My granddad swore the harbour only rings like that when a route comes home.",いまの鐘、聞こえたかい！？ 地図に道が帰ってきたときだけ、港はああやって鳴るってじいちゃんが言ってたんだ。
+dlg_kaia_post_2,"Wait till you get your sea legs — next time a ferry shows up, you're joining my crew for lunch.",そのうち船が出せるようになったら、今度はあたしの船で昼飯にしよう。
+
+dlg_wen_pre_1,"Don't mind an old woman's fussing, dear. The bakery ovens are warm if you need a breather.",年寄りの世話焼きなんて気にしなくていいよ。一息つきたくなったらパン屋の窯が温かいからね。
+dlg_wen_pre_sign,"Wait — did you ink the bakery sign back?! “Brinewick Bakery”! Oh, my knees feel twenty years younger!",おや――パン屋の看板、インクで戻してくれたのかい！？ 『潮風パン屋』！ いやあ、腰まで二十歳若返った気分だよ！
+dlg_wen_post_1,"The lighthouse... I remember! “Brinewick Lighthouse.” And the keeper...",灯台の名前……思い出したよ！ 『潮風灯台』。それと守り人は……
+dlg_wen_post_2,"He wore a patched coat, and he always carried a tiny orange fox cub on his shoulder who stole everyone's scones!",つぎはぎの上着を着て、いつも肩に小さな赤い子狐を乗せてたよ。みんなのスコーンを盗み食いする子でねえ！
+dlg_wen_post_3,"...Wait. Why is little Ember hiding behind your cloak?",……おや？ 火種ちゃん、どうしてレンの後ろに隠れてるんだい？
+dlg_wen_ember_panic,"Scones are a harbour-wide public hazard, Mrs. Wen! I was performing safety inspections! ...Look, a seagull!",スコーンは港全体の危険物なんだよ婆さん！ 安全点検だったの！ ……ほら、あそこにカモメが！
+
+dlg_bakery_sign_blank,A weathered wooden sign hangs above the door. The painted letters have faded into blank pale wood.,扉の上の古い木の看板。書かれていた文字が、白く色褪せて消えてしまっている。
+dlg_bakery_sign_restored,The warm painted lettering shines clearly: “Brinewick Bakery”.,温かい手書きの文字がくっきりと輝いている――『潮風パン屋』。
+dlg_bakery_sign_ink_ask,Spend 1 Memory Ink to restore the faded bakery sign?,記憶のインクを1つ使って、消えたパン屋の看板を取り戻す？
+dlg_ink_confirm_yes,Restore with Ink (-1),インクで復旧する（-1）
+dlg_ink_confirm_no,Save Ink for Later,今はとっておく
+
+dlg_third_step_stumble,Whoa! The third stone step dips under your boot — half-erased and crumbling into mist.,おっと！ 三段目の石が足元でぐらついた――半分消えかけて、霧に崩れそうだ。
+dlg_third_step_ember,Mrs. Wen wasn't kidding! That step remembers being broken harder than most people remember breakfast.,ウェン婆さんの言った通り！ 朝ごはんより頑固に「壊れてる」って覚えてるね。
+dlg_third_step_ink_ask,Spend 1 Memory Ink to mend the broken third step?,記憶のインクを1つ使って、壊れた三段目を修復する？
+dlg_third_step_repaired,Golden ink weaves through the stone! The third step settles firmly beneath your boots.,黄金のインクが石を縫い合わせる！ 三段目がブーツの下でしっかり落ち着いた。
+dlg_third_step_safe,The third step rests firm and warm with faint golden mortar.,三段目はほのかな黄金の継ぎ目を宿して、しっかり安定している。
+
+dlg_gull_cliffs_vista,Across the foaming channel rise the Gull Cliffs — a snapped rope bridge dangles in the wind.,白い波の向こうにカモメの崖がそびえている。切れた吊り橋が風に揺れている。
+dlg_gull_cliffs_ember,Too wide to jump! Maybe if we befriend a wind spirit someday we can glide right across.,飛び越えるには広すぎるね！ そのうち風の精霊と友達になれたら、ふわっと渡れるかも。
+
+dlg_pocha_spook_1,Splash! Pocha vanishes beneath the ripples! Ember grins: “Easy! You walk like a landslide. Hold Shift or push the stick gently to tip-toe.”,ばしゃん！ ぽちゃが波紋の向こうへ潜ってしまった！ 火種がニヤリ。「足音が岩崩れみたいだよ。Shiftかスティックをそっと倒して歩こう。」
+dlg_pocha_spook_2,Pocha darts to another tide pool! “Too quick! Move slowly with your lantern warm and wait three quiet heartbeats.”,ぽちゃが別の潮だまりへ逃げた！ 「速すぎ！ 提灯を灯したまま、そーっと近づいて3秒待ってごらん。」
+dlg_pocha_need_shell,Pocha peeks bravely with sparkling bubble cheeks — waiting for a small coastal gift. (Check the shore rocks for a Tide Shell!),ぽちゃが泡の頬をぷくっとさせて、小さな海の贈り物を待っている。（海岸の岩場で「潮の貝殻」を探そう！）
+dlg_pocha_befriend_1,Wren kneels quietly by the tide pool and holds out the pearly Tide Shell.,レンは潮だまりのそばに静かにしゃがみ、真珠色の潮の貝殻を差し出した。
+dlg_pocha_befriend_2,Pocha takes three solemn steps... pauses to apologise to a ripple... then hugs the shell with a happy squeak!,ぽちゃは3歩だけ勇敢に歩み寄り……波紋にぺこりと謝ってから……嬉しそうに貝殻を抱きしめた！
+dlg_pocha_befriend_3,"Ember laughs softly: “Look at that — brave for three seconds flat. Welcome to the atlas, little bubble!”","火種がやさしく笑う。「ほらね、3秒だけ勇敢。地図帳へようこそ、ちっちゃい泡！」"
+dlg_pocha_after,Pocha blows a proud greeting bubble! (Coastal collectibles now glint brightly when you pass near.),ぽちゃが誇らしげに挨拶の泡をぷくっと吹いた！（水辺の宝物が近くでキラキラ光るようになった。）
+
+dlg_keeper_echo_1,A warm translucent lantern flickers beside the lighthouse rail — beside another etched fox mark.,灯台の手すりのそばに、透き通った提灯の残像がゆらめいている――そばにはもう一つの狐の印。
+dlg_keeper_echo_2,For half a heartbeat a quiet voice hums an old harbour tune... then fades into sea mist.,ほんの一瞬、誰かの穏やかな鼻歌が港の旋律をなぞり……潮霧へと溶けていった。
+dlg_keeper_echo_3,"Ember stares at the empty railing, ears flat. “...Come on, Wren. Let's survey this coast and give the lighthouse back its name.”","火種は空っぽの手すりを見つめ、耳を伏せた。「……行こう、レン。この海岸を測量して、灯台に名前を返そう。」"
+
+survey_title,Lighthouse Triangulation,灯台からの三角測量
+survey_instruction,Aim the brass compass at 3 Brinewick landmarks and lock each point (WASD / Drag + E or Tap).,真鍮のコンパスを3つの目印に合わせて固定しよう（WASD / ドラッグ ＋ E またはタップ）。
+survey_progress,Landmarks Locked: %d / 3,固定した目印：%d / 3
+landmark_bakery,Bakery Roof,パン屋の屋根
+landmark_bell,Harbour Ferry Bell,港の渡し鐘
+landmark_pools,Tide Pools,潮だまり
+survey_cutin_1,Ink flows across the living page! Lines connect harbour wall to bakery lane to tide pools...,生きているページにインクが走る！ 港の石垣とパン屋通り、潮だまりが一本の線で結ばれる……。
+survey_cutin_2,At the headland's crown the parchment blooms with a forgotten name: “Brinewick Lighthouse.”,岬の頂に、忘れられていた名前がインクで咲く――『潮風灯台』。
+
+spr_ember_name,Ember,火種（ひだね）
+spr_ember_role,Lantern Fox • Reveal Fog & Marks,提灯狐 • 霧や印を照らす
+spr_ember_bio,“A small fox carrying a lantern and several opinions. Claims he did not draw the fox-shaped mark. Probably lying. Possibly afraid.”,「提灯と、たくさんの意見を持ち歩く小さな狐。狐の印は描いていないと言う。たぶん嘘。もしかしたら、怖いのかもしれない。」
+spr_ember_hint,Companion from the beginning.,旅の最初から一緒の相棒。
+
+spr_pocha_name,Pocha,ぽちゃ
+spr_pocha_role,Tide-Pool Spirit • Marks Coastal Items,潮だまりの精霊 • 水辺の宝を光らせる
+spr_pocha_bio,"“Lives in the pause between waves. Brave for three seconds, then apologises to the sea.”",「波と波のあいだの、ひと呼吸に住む。3秒だけ勇敢で、そのあと海に謝る。」
+spr_pocha_hint,Shy spirit hiding in foggy Tide Pools. Walk gently with Ember's lantern.,潮だまりの霧に隠れる恥ずかしがり屋。提灯を灯してそーっと近づこう。
+
+spr_komugi_name,Komugi,こむぎ
+spr_komugi_role,Bakery Yeast Spirit • Full Game Region 1,パン酵母の精霊 • 本編第1地域
+spr_komugi_bio,"“Rises to every occasion, given warmth and time. Do not poke before proofing.”",「温かさと時間があれば、どんな場面でも膨らむ。発酵前に突かないこと。」
+spr_komugi_hint,Smells like warm bread behind the Bakery ovens (Coming in full Brinewick Coast).,パン屋の窯の奥から焼きたての香り（潮風村の本編で登場）。
+
+spr_soyokaze_name,Soyokaze,そよ風
+spr_soyokaze_role,Gull Breeze Spirit • Full Game Region 1,カモメの風精霊 • 本編第1地域
+spr_soyokaze_bio,"“Knows every roof, chimney, and secret picnic in Brinewick. Cannot keep a secret. Can keep you airborne.”",「潮風村の屋根も煙突も、内緒のピクニックも全部知っている。秘密は守れない。あなたは空に保てる。」
+spr_soyokaze_hint,Nests beyond the broken bridge on Gull Cliffs (Coming in full Brinewick Coast).,切れた吊り橋の向こう、カモメの崖（潮風村の本編で登場）。
+
+spr_suzu_name,Suzu,すず
+spr_suzu_role,Sunken Bell Jellyfish • Full Game Region 1,沈み鐘クラゲ • 本編第1地域
+spr_suzu_bio,"“Rings for ferries that no longer arrive. Still announces every departure, just in case.”",「もう来ない渡し船のために鳴る。それでも念のため、出発はいつも告げる。」
+spr_suzu_hint,Echoes beneath the Harbour Pier at dusk (Coming in full Brinewick Coast).,夕暮れの港の桟橋の下で鳴り響く（潮風村の本編で登場）。
+
+spr_watari_name,Watari,わたり
+spr_watari_role,Old Ferry Turtle • Full Game Region 1,古い渡し亀 • 本編第1地域
+spr_watari_bio,"“Has carried bakers, brides, runaways, and one very apologetic fox. Remembers every fare. Charges soup.”",「パン屋も、花嫁も、家出人も、やけに謝る狐も運んできた。乗客は全員覚えている。運賃はスープ。」
+spr_watari_hint,Awaits Mrs. Wen's soup at the restored pier (Coming in full Brinewick Coast).,復旧した桟橋でウェン婆さんのスープを待つ（潮風村の本編で登場）。
+cutin_keeper_echo_title,Memory Echo — Brinewick Lighthouse,記憶の残像 ―― 潮風灯台

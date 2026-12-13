@@ -1,0 +1,16 @@
+# Godot 4 cache & builds
+prototype/.godot/
+prototype/builds/
+
+# Keystores & large binaries
+*.keystore
+*.jks
+*.apk
+*.aab
+*.tpz
+*.tmp
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+*.log
